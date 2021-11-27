@@ -1,5 +1,3 @@
-# Slander Crimson Telegram Theme
-
 ![Slander Crimson Theme](https://user-images.githubusercontent.com/43663476/143668793-a2ba30ec-f4c9-48cf-8568-d055844e3137.png)
 
 ⇨ [**Theme share link**](https://t.me/addtheme/slandercrimson) 
